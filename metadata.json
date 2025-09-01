@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Ulinzi: Your Digital Guardian",
+  "description": "An AI-powered safety application designed to safeguard users from gender-based violence (GBV) and unsafe environments. It features an emergency SOS button, an AI safety chatbot, a crowdsourced safety map, and educational resources on user rights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
